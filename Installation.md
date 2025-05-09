@@ -8,12 +8,13 @@ There are two ways to install Fahmatrix:
 ## 🛠 2. Build from Source
 Clone the repository and build it locally:
 
-> git clone https://github.com/moustafa-nasr/fahmatrix.git
-> cd fahmatrix
-> ./gradlew build
+    git clone https://github.com/moustafa-nasr/fahmatrix.git
+    cd fahmatrix
+    ./gradlew build
 
 You’ll find the compiled .jar in:
-> build/libs/fahmatrix-<version>.jar
+
+    build/libs/fahmatrix-<version>.jar
 
 ## ☁️ Future Support
 
