@@ -1,0 +1,27 @@
+## 🧠 Head and Tail Example
+
+This example shows how to:
+* Preview only the top few rows with `.head()`
+* View the last few rows using `.tail()`
+
+        import com.fahmatrix.DataFrame;
+
+        public class HeadAndTail {
+            public static void main(String[] args) {
+                DataFrame csv1 = new DataFrame();
+                csv1.readCSV("addresses.csv");
+                csv1.head().print();
+
+                DataFrame csv2 = new DataFrame();
+                csv2.readCSV("small_data.csv");
+                csv2.tail().print();
+            }
+        }
+
+## 📌 Notes
+
+* `head()` by default shows the first 5 rows
+* `tail()` shows the last 5 rows
+* Great for verifying data structure before full analysis
+
+> You can find Example files [over here](https://github.com/moustafa-nasr/Fahmatrix/tree/main/examples/exampleFiles)
