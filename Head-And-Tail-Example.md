@@ -24,4 +24,4 @@ This example shows how to:
 * `tail()` shows the last 5 rows
 * Great for verifying data structure before full analysis
 
-> You can find Example files [over here](https://github.com/moustafa-nasr/Fahmatrix/tree/main/examples/exampleFiles)
+> You can find the example files [over here](https://github.com/moustafa-nasr/Fahmatrix/tree/main/examples/exampleFiles)
