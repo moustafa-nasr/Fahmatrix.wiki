@@ -44,4 +44,4 @@ This example demonstrates how to:
 * Works with small and large datasets out of the box
 
 
-> You can find the example files [over here](https://github.com/moustafa-nasr/Fahmatrix/tree/main/examples/)
+> You can find the example files [over here](https://github.com/moustafa-nasr/Fahmatrix/tree/main/examples/exampleFiles)
