@@ -11,6 +11,11 @@ Loads a CSV or TSV file into the DataFrame. It parses headers as column names an
 - **Use Case:** Quickly load data for analysis.
 - **Note:** Make sure the file path is correct before calling.
 
+#### `readXlsx(String filePath)`
+Loads a Microsft Excel xlsx file into the DataFrame. It parses headers as column names and uses the row order as index.
+- **Use Case:** Quickly load data for analysis.
+- **Note:** Make sure the file path is correct before calling.
+
 #### `addColumn(String name, List<Object> data)`
 Adds a new column to the existing DataFrame.
 - **Use Case:** Manually create a DataFrame or append computed columns.
@@ -35,9 +40,55 @@ Returns the last 5 rows (or last `n` rows) of the DataFrame as a new DataFrame o
 
 ### 🔍 Data Selection
 
+#### `getByLabel(String rowLabel, String colLabel)`
+Returns an object containing cell value.
+- **Use Case:** Used to select cell by row and column name.
+- this is different than traditional Excel naming system "A1"❌, "B1"❌, "A" "1"❌
+
+#### `getByLabels(String[] rowLabels, String[] colLabels)`
+Returns a `DataFrame` object containing all values in the specified rows and columns.
+- **Use Case:** Used to select only the needed rows and columns.
+
 #### `getColumn(String name)`
 Returns a `Series` object containing all values in the specified column.
 - **Use Case:** Work with one column for transformations or statistics.
+
+#### `getColumnsByPosition(int[])`
+Returns a `DataFrame` object containing all values in the specified columns.
+- **Use Case:** Used to select only the needed columns.
+
+#### `getColumnsByLabel(String[] columnLabels)`
+Returns a `DataFrame` object containing all values in the specified columns.
+- **Use Case:** Used to select only the needed columns.
+
+#### `getRowsByLabel(String[] rowLabels)`
+Returns a `DataFrame` object containing all values in the specified rows.
+- **Use Case:** Used to select only the needed rows.
+
+#### `getByPosition(int rowIdx, int colIdx)`
+Returns an object containing cell value.
+- **Use Case:** Used to select cell by row and column positions.
+
+#### `getByPositions(int[] rowIndices, int[] colIndices)`
+Returns a `DataFrame` object containing all values in the specified rows and columns.
+- **Use Case:** Used to select only the needed rows and columns.
+
+#### `getRowsByPosition(int[] rowIndices)`
+Returns a `DataFrame` object containing all values in the specified rows.
+- **Use Case:** Used to select only the needed rows.
+
+#### `select()`
+Returns a `DataSelector` builder object that is used to select data in builder pattern format.
+- **Use Case:** dataframe.select().rows(rowIndices or rowLabels).columns(columnIndices or columnLabels).get()
+
+
+---
+
+### ⚙️ Data Operations
+
+#### `transpose()`
+Returns a `DataFrame` object containing all values but columns are rows and rows are columns.
+- **Use Case:** Used to reverse the data.
 
 ---
 
