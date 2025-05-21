@@ -21,6 +21,9 @@ This example demonstrates how to select certain rows or columns from data.
                 DataFrame result = df.getRowsByPosition(new int[]{1,2,3,5,6,8,110,10000,99});
                 result = result.getByPositions(new int[0],new int[]{1,2,5});
                 result.print();
+
+                // save the results to JSON File
+                result.writeCSV(".\\examples\\exampleFiles\\customers-edited.csv");
                 
                 // One line Select using builder pattern
                 df.select().rows(new int[]{1,2,3,5,6,8,110,10000,99}).columns(new int[]{1,2,5}).get().print();
@@ -30,7 +33,8 @@ This example demonstrates how to select certain rows or columns from data.
 
 ## 🧠 What You Learn
 
-* Import CSV file
+* Import a CSV file
+* Export As CSV
 * Select Rows
 * Select Columns
 * Use builder pattern to select in one line
