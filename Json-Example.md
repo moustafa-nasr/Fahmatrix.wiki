@@ -1,4 +1,4 @@
-## 📂 JSON Example
+## 🕯️ JSON Example
 
 This example demonstrates how to:
 * Load JSON files
