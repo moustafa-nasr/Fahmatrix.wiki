@@ -11,6 +11,7 @@
 - [👖 Basic Select Example](./Basic-Select-Example)
 - [🧠 Advanced Series Example](./Advanced-Series-Example)
 - [📂 CSV Import Example](./CSV-Import-Example)
+- [🕯️ JSON Example](./Json-Example)
 - [🎩 Microsoft Excel Xlsx Import](./Microsoft-Excel-Xlsx-Import-Example)
 - [🪄 Head and Tail Example](./Head-And-Tail-Example)
 
