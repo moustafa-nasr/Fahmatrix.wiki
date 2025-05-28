@@ -16,9 +16,44 @@ Loads a Microsft Excel xlsx file into the DataFrame. It parses headers as column
 - **Use Case:** Quickly load data for analysis.
 - **Note:** Make sure the file path is correct before calling.
 
+#### `readOds(String filePath)`
+Loads an ODS (OpenDocument Spreadsheet) file into the DataFrame. It parses headers as column names and uses the row order as index.
+- **Use Case:** Quickly load data for analysis.
+- **Note:** Make sure the file path is correct before calling.
+
+#### `readJson(String filePath)`
+Loads a JSON file into the DataFrame. It parses headers as column names and uses the row order as index.
+- **Use Case:** Quickly load data for analysis.
+- **Note:** Make sure the file path is correct before calling.
+- **Note:** Make sure it has a simple non-nested JSON format.
+
 #### `addColumn(String name, List<Object> data)`
 Adds a new column to the existing DataFrame.
 - **Use Case:** Manually create a DataFrame or append computed columns.
+
+---
+
+### 📥 Data Output
+
+#### `writeCSV(String filePath)`
+Saves DataFrame data into CSV file with default delimiter
+- **Use Case:** Quickly save data to certain file.
+
+#### `writeCSV(String filePath, char delimiter, boolean hasQuotes)`
+Saves DataFrame data into CSV file with custom options
+- **Use Case:** Quickly save data to certain file.
+
+#### `writeXlsx(String filePath)`
+Saves DataFrame data into Microsoft Xlsx file with default sheet name 'sheet1'
+- **Use Case:** Quickly save data to certain file.
+ 
+#### `writeOds(String filePath)`
+Saves DataFrame data into ODS (OpenDocument Spreadsheet) with default sheet name 'sheet1'
+- **Use Case:** Quickly save data to certain file.
+
+#### `writeJson(String filePath)`
+Saves DataFrame data into txt file with JSON format
+- **Use Case:** Quickly save data to certain file.
 
 ---
 
@@ -122,6 +157,7 @@ DataFrame df = new DataFrame();
 df.readCSV("data.csv");
 df.print();
 df.describe();
+df.select().rows(new int[]{1,2,3,5,6,8,110,10000,99}).columns(new int[]{1,2,5}).get().writeXlsx("output.xlsx");
 ```
 
 ---
