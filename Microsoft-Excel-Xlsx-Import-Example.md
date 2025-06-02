@@ -23,6 +23,12 @@ This example demonstrates how to import Xlsx files.
             }
         }
 
+## 📂 Input Data
+
+* [`small_data.xlsx`](https://github.com/moustafa-nasr/Fahmatrix/blob/main/examples/exampleFiles/small_data.xlsx) — sample data saved by Microsoft Office
+
+* [`small_data-google.xlsx`](https://github.com/moustafa-nasr/Fahmatrix/blob/main/examples/exampleFiles/small_data-google.xlsx) — sample data saved by Google Docs
+
 
 ## ✅ Key Features
 
@@ -31,4 +37,4 @@ This example demonstrates how to import Xlsx files.
 * Works with small and large datasets out of the box
 
 
-> You can find the example files [over here](https://github.com/moustafa-nasr/Fahmatrix/tree/main/examples/exampleFiles)
+

@@ -18,7 +18,12 @@ This example shows how to:
             }
         }
 
-## 📌 Notes
+## 📂 Input Data
+
+* [`addresses.csv`](https://github.com/moustafa-nasr/Fahmatrix/blob/main/examples/exampleFiles/addresses.csv) — large dataset names and addresses
+
+* [`small_data.csv`](https://github.com/moustafa-nasr/Fahmatrix/blob/main/examples/exampleFiles/small_data.csv) — sample data
+## 📌 What This Example Covers:
 
 * `head()` by default shows the first 5 rows
 * `tail()` shows the last 5 rows

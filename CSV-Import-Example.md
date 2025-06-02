@@ -36,12 +36,21 @@ This example demonstrates how to:
         }
 
 
+## 📂 Input Data
+
+* [`addresses.csv`](https://github.com/moustafa-nasr/Fahmatrix/blob/main/examples/exampleFiles/addresses.csv) — large dataset names and addresses
+
+* [`snakes_count_10000.csv`](https://github.com/moustafa-nasr/Fahmatrix/blob/main/examples/exampleFiles/snakes_count_10000.csv) — large dataset with game session lengths
+
+* [`customers-100000.csv`](https://github.com/moustafa-nasr/Fahmatrix/blob/main/examples/exampleFiles/customers-100000.csv) — large customer list with numeric phone column
+
+* [`small_data.csv`](https://github.com/moustafa-nasr/Fahmatrix/blob/main/examples/exampleFiles/small_data.csv) — sample data CSV format
+
+* [`small_data.tsv`](https://github.com/moustafa-nasr/Fahmatrix/blob/main/examples/exampleFiles/small_data.tsv) — sample data TSV format
+
 
 ## ✅ Key Features
 
 * `.readCSV()` handles both CSV and TSV
 * `.print()` helps with quick inspection
 * Works with small and large datasets out of the box
-
-
-> You can find the example files [over here](https://github.com/moustafa-nasr/Fahmatrix/tree/main/examples/exampleFiles)

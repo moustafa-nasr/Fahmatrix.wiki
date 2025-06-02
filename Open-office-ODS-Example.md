@@ -57,11 +57,13 @@ And To Save
             }
         }
 
+## 📂 Input Data
+
+* [`small_data-google.ods`](https://github.com/moustafa-nasr/Fahmatrix/blob/main/examples/exampleFiles/small_data.tsv) — sample data saved by Google Docs
+
+
 ## ✅ Key Features
 
 * `.readOds()` handles loading ODS files
 * `.writeOds()` handles saving ODS files
 * Works with small and large datasets out of the box
-
-
-> You can find the example files [over here](https://github.com/moustafa-nasr/Fahmatrix/tree/main/examples/exampleFiles)

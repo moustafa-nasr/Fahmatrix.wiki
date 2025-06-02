@@ -27,7 +27,6 @@ This example demonstrates how to Export to Xlsx files.
                     
                     // Export to XLSX
                     df.writeXlsx("output.xlsx");
-                    System.out.println("DataFrame exported to output.xlsx successfully!");
 
                 }
             }
@@ -39,5 +38,3 @@ This example demonstrates how to Export to Xlsx files.
 * `.addColumn()` adds data column from List of Objects
 * Works with small and large datasets out of the box
 
-
-> You can find the example files [over here](https://github.com/moustafa-nasr/Fahmatrix/tree/main/examples/exampleFiles)

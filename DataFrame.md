@@ -116,6 +116,43 @@ Returns a `DataFrame` object containing all values in the specified rows.
 Returns a `DataSelector` builder object that is used to select data in builder pattern format.
 - **Use Case:** dataframe.select().rows(rowIndices or rowLabels).columns(columnIndices or columnLabels).get()
 
+---
+
+### 🗄️ Data Filtering
+
+#### `filterContains(String columnName, String substring)`
+Returns a `DataFrame` object containing filtered rows where the specified column contains the given substring.
+- **Use Case:** Used to filter string data that contains substring.
+
+#### `filterEquals(String columnName, String value)`
+Returns a `DataFrame` object containing filtered rows where the specified column equals the given value (case-sensitive).
+- **Use Case:** Used to filter string data that is equal to value.
+
+#### `filterEqualsIgnoreCase(String columnName, String value)`
+Returns a `DataFrame` object containing filtered rows where the specified column equals the given value (case-insensitive).
+- **Use Case:** Used to filter string data that is equal to value.
+
+#### `filterByStringPredicate(String columnName, java.util.function.Predicate<String> predicate)`
+Returns a `DataFrame` object containing filtered rows where the specified column matches the predicate.
+- **Use Case:** Used to filter string data using custom filters and lambda expressions.
+
+#### `filterStartsWith(String columnName, String prefix)`
+Returns a `DataFrame` object containing filtered rows where the specified column starts with the given prefix.
+- **Use Case:** Used to filter string data that starts with prefix.
+
+#### `filterEndsWith(String columnName, String suffix)`
+Returns a `DataFrame` object containing filtered rows where the specified column ends with the given suffix.
+- **Use Case:** Used to filter string data that ends with suffix.
+
+#### `filterRegex(String columnName, String regex)`
+Returns a `DataFrame` object containing filtered rows where the specified column matches the given regex pattern.
+- **Use Case:** Used to filter string data that matches the regex expression.
+
+#### `filterNotEmpty(String columnName)`
+Returns a `DataFrame` object containing filtered rows where the specified column is not null and not empty.
+- **Use Case:** Used to filter empty data. 
+
+
 
 ---
 
@@ -157,7 +194,7 @@ DataFrame df = new DataFrame();
 df.readCSV("data.csv");
 df.print();
 df.describe();
-df.select().rows(new int[]{1,2,3,5,6,8,110,10000,99}).columns(new int[]{1,2,5}).get().writeXlsx("output.xlsx");
+df.select().rows(new int[]{1,2,3,5,6,8,110,10000,99}).columns(new int[]{1,2,5}).filterNotEmpty("Name").get().writeXlsx("output.xlsx");
 ```
 
 ---

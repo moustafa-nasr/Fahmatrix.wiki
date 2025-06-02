@@ -31,6 +31,11 @@ This example demonstrates how to select certain rows or columns from data.
         }
 
 
+## 📂 Input Data
+
+* [`customers-100000.csv`](https://github.com/moustafa-nasr/Fahmatrix/blob/main/examples/exampleFiles/customers-100000.csv) — large customer list with numeric phone column
+
+
 ## 🧠 What You Learn
 
 * Import a CSV file
